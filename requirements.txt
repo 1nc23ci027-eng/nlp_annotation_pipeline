@@ -1,0 +1,16 @@
+pandas
+numpy
+scikit-learn
+transformers
+torch
+nltk
+statsmodels
+matplotlib
+seaborn
+flask
+streamlit
+requests
+tweepy
+openai
+anthropic
+scipy
